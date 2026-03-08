@@ -1,0 +1,35 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    color: white;
+    font-weight: 600;
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: linear-gradient(to bottom right, #EEFABD, #A0D585);
+  }
+  
+  #startBtn, #restartBtn {
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color:#6984A9;
+    cursor: pointer;
+  }
+  
+  #gameCanvas {
+    border: 2px solid #263B6A;
+    display: none;
+  }
+  
+  #gameOverScreen {
+    display: none;
+    text-align: center;
+  }
+  
